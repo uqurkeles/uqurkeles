@@ -14,17 +14,6 @@ I am a Mechatronics Engineering graduate and an Electrical Engineering MSc stude
 - Electrical machines, motor drives and control systems
 - Applied electromagnetics and engineering simulation
 
-## Selected Engineering Projects
-
-| Project | Engineering scope |
-| --- | --- |
-| [125 W Buck Converter](https://github.com/uqurkeles/125W-Buck-Converter-Design) | DC–DC converter design, analytical calculations, LTspice simulation and control-loop development. In progress. |
-| [2.65 MVA Synchronous Generator](https://github.com/uqurkeles/Synchronous-Generator-Design) | Analytical machine design, CAD geometry and finite-element electromagnetic analysis. In progress. |
-| [ZYNQ High-Speed PCB](https://github.com/uqurkeles/ZYNQ-HS-DEV) | Zynq-based high-speed hardware design. |
-| [Power Bank PCB](https://github.com/uqurkeles/Powerbank-PCB) | Power management circuit and PCB design. |
-| [Power Electronics Lab](https://github.com/uqurkeles/power-electronics-lab) | Practical converter experiments and engineering measurements. |
-| [PCB Debug Lab](https://pcb-debug-lab.vercel.app) | Interactive electronics troubleshooting and engineering education. |
-
 ## Technical Toolkit
 
 | Area | Tools and technologies |
@@ -34,13 +23,3 @@ I am a Mechatronics Engineering graduate and an Electrical Engineering MSc stude
 | Modeling and control | MATLAB, Simulink |
 | Embedded development | STM32, C/C++ |
 | Engineering automation and documentation | Python, Git, AutoCAD |
-
-## Engineering Resources & Studies
-
-- [Altium Component Library](https://github.com/uqurkeles/uk_altium_library) — schematic symbols and PCB footprints.
-- [Electromagnetics Mastery](https://github.com/uqurkeles/Electromagnetics-Mastery) — structured study of electromagnetic theory and engineering applications.
-- [Control Engineering Mastery](https://github.com/uqurkeles/Control-Engineering-Mastery) — control theory and applied engineering projects.
-
----
-
-For more information about my background and projects, visit my [personal engineering portfolio](https://ugurkeles.vercel.app).
