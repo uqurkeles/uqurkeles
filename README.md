@@ -19,7 +19,7 @@ I am a Mechatronics Engineering graduate and an Electrical Engineering MSc stude
 | Area | Tools and technologies |
 | --- | --- |
 | Electronics design | Altium Designer, LTspice |
-| Electromagnetic and machine analysis | ANSYS Maxwell, Motor-CAD, FEMM |
+| Electromagnetic and machine analysis | ANSYS Maxwell |
 | Modeling and control | MATLAB, Simulink |
 | Embedded development | STM32, C/C++ |
-| Engineering automation and documentation | Python, Git, AutoCAD |
+| Engineering automation and documentation | Python, Git |
